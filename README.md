@@ -6,7 +6,7 @@ NitishDraw is a personal distribution built from [Excalidraw](https://github.com
 
 ## Project links
 
-- [Source repository](https://github.com/nitishrai8931/excalidraw)
+- [Source repository](https://github.com/nitishrai8931/nitishdraw)
 - [Original Excalidraw project](https://github.com/excalidraw/excalidraw)
 - [Upstream license](LICENSE)
 
