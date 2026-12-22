@@ -1,36 +1,14 @@
-<p align="center">
-  <a href="https://excalidraw.com" target="_blank" rel="noopener">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
-      <img alt="Excalidraw whiteboard: hand-drawn like diagrams, real-time collaboration, end-to-end encrypted, free and open source" src=".github/assets/banner-light.png" width="100%">
-    </picture>
-  </a>
-</p>
+# NitishDraw
 
-<p align="center">
-  <a href="https://excalidraw.com"><b>Excalidraw Editor</b></a> ·
-  <a href="https://plus.excalidraw.com/docs/sdk">Documentation</a> ·
-  <a href="https://www.npmjs.com/package/@excalidraw/excalidraw">npm</a> ·
-  <a href="https://plus.excalidraw.com/blog">Blog</a> ·
-  <a href="https://plus.excalidraw.com">Excalidraw+</a>
-</p>
+A collaborative whiteboard for sketching diagrams with a hand-drawn feel.
 
-<p align="center">
-  <a href="https://github.com/excalidraw/excalidraw/blob/master/LICENSE">
-    <img alt="Excalidraw is released under the MIT license." src="https://img.shields.io/badge/license-MIT-blue.svg"  /></a>
-  <a href="https://www.npmjs.com/package/@excalidraw/excalidraw">
-    <img alt="npm downloads/month" src="https://img.shields.io/npm/dm/@excalidraw/excalidraw"  /></a>
-  <a href="https://plus.excalidraw.com/docs/sdk/contributing">
-    <img alt="PRs welcome!" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat"  /></a>
-  <a href="https://discord.gg/UexuTaE">
-    <img alt="Chat on Discord" src="https://img.shields.io/discord/723672430744174682?color=738ad6&label=Chat%20on%20Discord&logo=discord&logoColor=ffffff&widget=false"/></a>
-  <a href="https://deepwiki.com/excalidraw/excalidraw">
-    <img alt="Ask DeepWiki" src="https://deepwiki.com/badge.svg" /></a>
-  <a href="https://twitter.com/excalidraw">
-    <img alt="Follow Excalidraw on Twitter" src="https://img.shields.io/twitter/follow/excalidraw.svg?label=follow+@excalidraw&style=social&logo=twitter"/></a>
-</p>
+NitishDraw is a personal distribution built from [Excalidraw](https://github.com/excalidraw/excalidraw). It keeps the upstream project’s MIT license and credits its authors. This repository is maintained by Nitish Rai.
 
-An open source virtual whiteboard with a hand-drawn style, collaborative and end-to-end encrypted. Sketch diagrams, wireframes or whatever you like at [excalidraw.com](https://excalidraw.com), or embed the editor in your own app with the [`@excalidraw/excalidraw`](https://www.npmjs.com/package/@excalidraw/excalidraw) React component.
+## Project links
+
+- [Source repository](https://github.com/nitishrai8931/excalidraw)
+- [Original Excalidraw project](https://github.com/excalidraw/excalidraw)
+- [Upstream license](LICENSE)
 
 ## Features
 
